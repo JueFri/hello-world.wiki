@@ -1,7 +1,4 @@
 
-# Beok TDS21WIFI-WP Thermoregulator
-
-
 *  Heating System: Applied to temperature control of water heating applicance. Not applicable to boilers.
 
 *  Control from your phone: Monitor and control your heating from anywhere using your phone.
